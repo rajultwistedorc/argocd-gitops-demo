@@ -1,0 +1,10 @@
+replicaCount: 1
+
+ingress:
+  enabled: true
+  host: webapp-staging.example.com
+
+hpa:
+  enabled: true
+  minReplicas: 1
+  maxReplicas: 3
